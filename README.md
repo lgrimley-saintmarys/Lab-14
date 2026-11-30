@@ -32,7 +32,8 @@ def make_shopkeeper(total_gold):
     nonlocal total_gold
     if total_gold<cost:
       return 'Go farm some more champions'
-    total_gold=total_gold_cost
+    total_gold=total_gold-cost
+    return total_gold
   return buy
 
 infinity_edge, zeal, gold = 3800, 1100, 3800
