@@ -72,4 +72,4 @@ add_one()
 Write a function contains which takes in two lists, l1 and l2, and will return True if all of the elements of l1 are in l2, False otherwise.
 
 # Problem 6
-Write a function union which takes in two lists, l1 and l2, without duplicates and will return a list consisting of all elements from l1 and l2 without duplicates.
+Write a function union which takes in two lists, l1 and l2, without duplicates and will return a sorted list consisting of all elements from l1 and l2 without duplicates.
